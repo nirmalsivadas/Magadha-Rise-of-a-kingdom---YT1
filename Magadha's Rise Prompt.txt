@@ -1,0 +1,19 @@
+I want to create my YouTube Short about **"The Rise of Magadha: Why Did One Kingdom Win?"**
+
+I have already created the ElevenLabs voiceover and downloaded the audio file. Use that exact audio as the narration.
+
+First, inspect the audio, determine its duration and analyze the narration. Then research the historical subject and develop a visually engaging scene-by-scene storyboard.
+
+Use the animation skills installed in this project. Choose the most suitable visual style automatically based on the story. You may use cinematic 3D environments, documentary-style maps, original 2D characters, animated infographics or other suitable techniques from the installed skills.
+
+The video must be vertical 9:16, designed specifically for YouTube Shorts.
+
+Make the visuals historically informed and visually memorable. Show the geography of ancient Magadha, its rivers, fertile land, strategic location, resources, important historical figures and political developments where they are relevant to the narration. Do not invent historical details or present uncertain reconstructions as established facts.
+
+Prioritize original character designs, engaging compositions, meaningful animation, cinematic transitions and clear visual storytelling.
+
+Before rendering the full video, show me the storyboard, character designs and a few representative scene previews. Wait for my approval before the full render.
+
+Preserve the original narration. Synchronize the animation, captions, music and sound effects to it.
+
+Follow the project's YouTube Shorts Production Director master instructions. Check the finished video carefully and deliver the final MP4 together with the project files.

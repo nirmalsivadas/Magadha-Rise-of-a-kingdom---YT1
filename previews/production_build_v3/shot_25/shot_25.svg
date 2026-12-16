@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#d7c39a"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Distant relief" inkscape:groupmode="layer">
+    <path id="path2" d="M0 640C155 558 288 568 411 631C531 693 628 676 753 604C873 533 990 558 1080 617V1657H0Z" style="fill:#879268"/>
+    <path id="path3" d="M0 933C122 846 252 844 370 906C487 968 577 955 700 874C826 791 960 810 1080 886V1690H0Z" style="fill:#627951"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Main field" inkscape:groupmode="layer">
+    <path id="path4" d="M0 1171C121 1119 210 1144 297 1189C385 1234 459 1240 534 1200C619 1155 676 1152 753 1194C841 1241 911 1247 1002 1193C1032 1175 1058 1169 1080 1178" style="fill:none;stroke:#4f91a0;stroke-width:44;stroke-linecap:round"/>
+    <path id="path5" d="M0 1164C121 1112 210 1137 297 1182C385 1227 459 1233 534 1193C619 1148 676 1145 753 1187C841 1234 911 1240 1002 1186" style="fill:none;stroke:#aac2a0;stroke-width:18;stroke-linecap:round"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • River &amp; connectors" inkscape:groupmode="layer">
+    <path id="path6" d="M0 1453C94 1386 193 1388 282 1444L329 1490C244 1461 167 1478 101 1523Z M817 1416C905 1369 986 1386 1042 1436L1080 1478V1552C1004 1501 937 1506 873 1547Z" style="fill:#3f5d45"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Polity / settlement" inkscape:groupmode="layer">
+    <path id="path7" d="M98 1331C199 1278 266 1282 337 1312M659 1308C737 1275 798 1287 856 1315m-627 39 21-12m263-49 19-11m311 46 20-12m-598 168 22-13m483 6 20-11" style="fill:none;stroke:#d9c895;stroke-width:5;stroke-linecap:round"/>
+    <path id="path8" d="M98 1614C231 1583 344 1603 449 1640C565 1681 681 1665 795 1630C899 1598 994 1610 1080 1645V1920H0Z" style="fill:#35483d;opacity:0.3"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Hatching &amp; accents" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Title &amp; caveat" inkscape:groupmode="layer">
+    <text id="text1" x="93" y="205" style="font-family:serif;font-size:44px;font-weight:700;letter-spacing:2px;fill:#25313a">GEOGRAPHY → OPPORTUNITY</text>
+    <text id="text2" x="99" y="251" style="font-family:sans-serif;font-size:15px;letter-spacing:1.4px;fill:#6a604d">GANGA PLAIN · TRIBUTARIES · HILL BASIN</text>
+    <text id="text3" x="98" y="1708" style="font-family:serif;font-size:19px;font-style:italic;fill:#4c4438">Terrain offered opportunities; it did not determine outcomes.</text>
+  </g>
+</svg>

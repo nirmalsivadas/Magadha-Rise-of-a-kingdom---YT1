@@ -1,0 +1,12 @@
+debug.log
+**/node_modules/
+*.blend1
+**/*Captions*.mp4
+previews/production_build_v3/captions_v3.srt
+previews/production_build_v3/caption_text/
+previews/production_build_v3/logs/*caption*.py
+previews/production_build_v3/logs/*caption*.log
+_bold_caption_preview.jpg
+_crisp_caption_preview.jpg
+_caption_preview*.jpg
+_final_overlay_check.jpg

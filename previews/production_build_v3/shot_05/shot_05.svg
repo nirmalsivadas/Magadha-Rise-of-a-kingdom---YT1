@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#e8d8b5"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Distant land" inkscape:groupmode="layer">
+    <path id="path2" d="M118 665C226 565 391 528 553 546C714 563 856 617 952 713L934 947C855 999 811 1087 781 1175C742 1288 672 1390 570 1452C484 1505 411 1469 350 1392C286 1311 260 1208 224 1117C180 1006 142 896 127 792Z" style="fill:#d5c399;stroke:#75644d;stroke-width:7"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Relief &amp; terrain" inkscape:groupmode="layer">
+    <path id="path3" d="M165 814C282 727 404 698 554 713C688 726 793 753 888 803M207 961C334 870 444 850 583 864C685 875 757 897 827 930M274 1112C389 1020 482 1008 601 1022C677 1030 726 1055 774 1082M342 1260C435 1186 511 1175 610 1193" style="fill:none;stroke:#b39b71;stroke-width:3;opacity:0.7"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • Water &amp; routes" inkscape:groupmode="layer">
+    <path id="path4" d="M168 810C318 790 416 823 550 825C678 827 792 790 914 769M168 836C321 817 417 850 550 851C683 853 793 817 915 795" style="fill:none;stroke:#4f91a0;stroke-width:8;stroke-linecap:round"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Vegetation &amp; objects" inkscape:groupmode="layer">
+    <path id="path5" d="M489 938C519 898 585 893 623 927C654 955 644 1002 606 1022C568 1042 512 1029 490 994C479 975 480 954 489 938Z" style="fill:#d6ae5a;stroke:#8e641b;stroke-width:5"/>
+    <path id="path6" d="M67 950l24-14m42 39 19-12m-61 129 25-14m160-282 19-12m625 79 23-11m-77 186 25-14m-681 278 25-13m627 44 21-14m-341-336 17-11m91 18 17-12" style="fill:none;stroke:#d8c392;stroke-width:4;stroke-linecap:round;opacity:0.62"/>
+    <path id="path7" d="M0 1610C168 1569 285 1585 398 1622C512 1658 624 1640 737 1608C861 1573 971 1581 1080 1621V1920H0Z" style="fill:#34483d;opacity:0.56"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Detail" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Title &amp; annotation" inkscape:groupmode="layer">
+    <text id="text1" x="95" y="207" style="font-family:serif;font-size:50px;font-weight:700;letter-spacing:3px;fill:#25313a">WHY MAGADHA?</text>
+    <text id="text2" x="100" y="251" style="font-family:sans-serif;font-size:17px;letter-spacing:2px;fill:#6a604d">A QUESTION OF PLACE, RESOURCES AND POLITICAL CHOICE</text>
+    <text id="text3" x="98" y="1702" style="font-family:serif;font-size:21px;font-style:italic;fill:#4c4438">Magadha’s rise reflects geography, resources and political agency.</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#e8d8b5"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Distant relief" inkscape:groupmode="layer">
+    <path id="path2" d="M0 710C154 633 286 650 411 714C528 774 626 757 748 677C852 610 973 634 1080 690V1580H0Z" style="fill:#879265"/>
+    <path id="path3" d="M0 1011C145 909 267 921 382 990C498 1059 597 1043 713 953C847 849 967 884 1080 961V1610H0Z" style="fill:#647950"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Landmass" inkscape:groupmode="layer">
+    <path id="path4" d="M0 1163C108 1112 190 1137 273 1182C355 1227 419 1239 489 1205C561 1170 616 1150 688 1188C772 1233 836 1257 917 1212C980 1177 1025 1172 1080 1191" style="fill:none;stroke:#4f91a0;stroke-width:48;stroke-linecap:round"/>
+    <path id="path5" d="M0 1154C108 1103 190 1128 273 1173C355 1218 419 1230 489 1196C561 1161 616 1141 688 1179C772 1224 836 1248 917 1203C980 1168 1025 1163 1080 1182" style="fill:none;stroke:#a8c5ab;stroke-width:21;stroke-linecap:round"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • Water &amp; pathways" inkscape:groupmode="layer">
+    <path id="path6" d="M0 1452C111 1388 214 1392 308 1449C389 1498 459 1505 530 1460L572 1565H0Z M665 1436C765 1380 853 1391 937 1447C992 1483 1044 1475 1080 1452V1590H635Z" style="fill:#435e45"/>
+    <path id="path7" d="M80 1275C163 1240 229 1249 284 1280M780 1312C865 1270 931 1277 1007 1317M351 1364C410 1338 455 1342 501 1360M603 1295C652 1276 692 1280 733 1302" style="fill:none;stroke:#d6c18c;stroke-width:5;stroke-linecap:round"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Fields &amp; growth" inkscape:groupmode="layer">
+    <path id="path8" d="M0 928C179 894 302 927 429 970M674 860C828 805 955 832 1080 887M117 1050l22-13m227-82 20-12m351-68 19-11m229 80 20-13m-583 198 18-11m392 28 19-12" style="fill:none;stroke:#d9c895;stroke-width:4;stroke-linecap:round;opacity:0.7"/>
+    <path id="path9" d="M0 1660C165 1621 309 1644 431 1684C556 1725 678 1700 789 1664C900 1628 1000 1643 1080 1675V1920H0Z" style="fill:#35493e;opacity:0.48"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Marks &amp; textures" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Titles &amp; notes" inkscape:groupmode="layer">
+    <text id="text1" x="95" y="207" style="font-family:serif;font-size:49px;font-weight:700;letter-spacing:3px;fill:#25313a">RESOURCES · POLITICAL LEADERSHIP</text>
+    <text id="text2" x="100" y="251" style="font-family:sans-serif;font-size:17px;letter-spacing:2px;fill:#6a604d">NATURAL ADVANTAGES DO NOT ACT ALONE</text>
+    <text id="text3" x="98" y="1710" style="font-family:serif;font-size:20px;font-style:italic;fill:#4c4438">Terrain, resources and successive choices interact over time.</text>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+{
+  "video": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "duration": "108.133333",
+    "nb_frames": "3244"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "44100",
+    "channels": 1,
+    "duration": "108.120816"
+  },
+  "container_duration": "108.133333",
+  "source_images": 28,
+  "source_assets_modified": false,
+  "expected_storyboard_frames": 3244,
+  "transitions": [
+    "dissolve",
+    "smoothleft",
+    "fade",
+    "smoothup",
+    "dissolve",
+    "smoothleft",
+    "dissolve",
+    "smoothright",
+    "dissolve",
+    "fade",
+    "wipeleft",
+    "dissolve",
+    "fade",
+    "dissolve",
+    "fade",
+    "smoothleft",
+    "dissolve",
+    "smoothup",
+    "dissolve",
+    "fade",
+    "dissolve",
+    "smoothright",
+    "fade",
+    "smoothleft",
+    "dissolve",
+    "fade",
+    "dissolve"
+  ],
+  "notes": [
+    "Image-based restrained Ken Burns movement; no depth masks were forced on flattened source art.",
+    "Storyboard timing estimates were quantized to 30 fps; original narration MP3 was muxed unchanged as source audio then encoded to AAC.",
+    "CFR delivery produced by dedicated transcode; inspect contact sheet and motion tests."
+  ]
+}

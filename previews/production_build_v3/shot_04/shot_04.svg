@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Parchment &amp; atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#e8d8b5"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Relief &amp; land" inkscape:groupmode="layer">
+    <path id="path2" d="M155 712C259 622 411 605 562 619C712 631 841 653 930 731L946 916C875 970 826 1047 798 1134C762 1247 699 1372 592 1444C513 1497 431 1473 369 1391C307 1309 279 1192 234 1098C189 1004 151 903 137 809Z" style="fill:#dfd0ad;stroke:#75644d;stroke-width:7;stroke-linejoin:round"/>
+    <path id="path3" d="M190 753C315 667 434 660 559 673C695 688 814 706 905 765M175 846C315 760 432 754 573 770C698 784 792 796 865 831M212 973C329 891 439 877 575 891C671 900 751 920 823 953M274 1101C383 1018 477 1004 592 1016C658 1023 708 1040 759 1068M337 1239C416 1173 503 1155 602 1172C643 1179 678 1195 711 1216M396 1350C461 1305 529 1298 603 1313" style="fill:none;stroke:#b8a27b;stroke-width:3;opacity:0.65;stroke-linecap:round"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Rivers &amp; routes" inkscape:groupmode="layer">
+    <path id="path4" d="M144 808C286 778 402 801 526 811C659 822 796 801 940 780M151 837C289 806 405 830 529 840C666 852 804 829 942 810M310 1034C320 992 321 955 317 916M590 1010C601 968 603 922 596 884M762 1015C779 971 800 934 826 902" style="fill:none;stroke:#4f91a0;stroke-width:7;stroke-linecap:round;opacity:0.84"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • Political marks" inkscape:groupmode="layer">
+    <path id="path5" d="M483 905C526 865 590 875 615 920C635 956 605 1000 560 1007C516 1013 475 985 473 949C472 931 477 917 483 905Z" style="fill:#d6ae5a;stroke:#725b3b;stroke-width:4"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Cartographic detail" inkscape:groupmode="layer">
+    <path id="path6" d="M97 1655H983" style="fill:none;stroke:#8d7657;stroke-width:2;opacity:0.55"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Title &amp; notes" inkscape:groupmode="layer">
+    <text id="text1" x="98" y="205" style="font-family:serif;font-size:54px;font-weight:700;letter-spacing:4px;fill:#25313a">MAGADHA</text>
+    <text id="text2" x="102" y="251" style="font-family:sans-serif;font-size:17px;letter-spacing:2px;fill:#715d45">APPROXIMATE CORE · PRESENT-DAY BIHAR FOR ORIENTATION</text>
+    <text id="text3" x="102" y="1711" style="font-family:serif;font-size:20px;font-style:italic;fill:#4c4438">Ancient political boundaries changed over time; no precise border is asserted.</text>
+  </g>
+</svg>

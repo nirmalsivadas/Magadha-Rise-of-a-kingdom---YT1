@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Parchment" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#e8d8b5"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Regional relief" inkscape:groupmode="layer">
+    <path id="path2" d="M134 627C247 549 391 540 541 557C689 574 826 606 927 683L940 875C862 952 822 1054 786 1159C747 1274 674 1382 576 1443C492 1496 413 1454 354 1375C295 1292 267 1185 224 1090C180 993 146 892 128 791Z" style="fill:#ded0ae;stroke:#75644d;stroke-width:7"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Approximate political space" inkscape:groupmode="layer">
+    <path id="path3" d="M166 708C291 640 424 621 553 635C688 649 807 670 900 723M167 860C300 783 423 768 555 782C681 796 785 817 859 852M216 1002C335 914 442 895 582 909C678 918 753 941 814 974M292 1148C395 1077 485 1057 604 1072C675 1081 726 1101 770 1125M367 1290C441 1237 522 1228 613 1244" style="fill:none;stroke:#b8a27b;stroke-width:3;opacity:0.62"/>
+    <path id="path4" d="M148 789C294 760 416 784 532 797C667 809 797 780 932 758M152 819C297 790 419 814 536 826C671 838 801 809 935 787" style="fill:none;stroke:#4f91a0;stroke-width:8;stroke-linecap:round"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • River &amp; routes" inkscape:groupmode="layer">
+    <path id="path5" d="M455 914C488 879 543 879 570 910C594 938 578 975 543 989C509 1002 466 982 453 951Z M608 920C687 892 752 888 822 901" style="fill:#d6ae5a;stroke:#8e641b;stroke-width:5;stroke-linecap:round"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Focus overlays" inkscape:groupmode="layer">
+    <path id="path6" d="M233 694l19-11m347-66 18-10m216 113 20-12m-667 466 18-10m591-76 19-11m-341 221 20-12m-381-156 19-12m637-811 20-12" style="fill:none;stroke:#9c865c;stroke-width:4;stroke-linecap:round;opacity:0.66"/>
+    <path id="path7" d="M0 1637C163 1597 290 1613 408 1654C534 1698 664 1678 783 1642C895 1609 991 1623 1080 1658V1920H0Z" style="fill:#35483d;opacity:0.3"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Topographic etching" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Text &amp; caveats" inkscape:groupmode="layer">
+    <text id="text1" x="92" y="205" style="font-family:serif;font-size:46px;font-weight:700;letter-spacing:2px;fill:#25313a">NANDAS · CONSOLIDATION</text>
+    <text id="text2" x="99" y="251" style="font-family:sans-serif;font-size:16px;letter-spacing:1.5px;fill:#6a604d">A LATER DYNASTY BUILDS ON EARLIER MAGADHAN POWER</text>
+    <text id="text3" x="98" y="1708" style="font-family:serif;font-size:19px;font-style:italic;fill:#4c4438">No army size or exact frontier is asserted.</text>
+    <text id="text4" x="410" y="780" style="font-family:serif;font-size:20px;font-style:italic;fill:#346f7a">GANGA</text>
+  </g>
+</svg>

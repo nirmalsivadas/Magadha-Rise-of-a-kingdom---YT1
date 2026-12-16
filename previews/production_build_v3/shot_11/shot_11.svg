@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#e8d8b5"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Background depth" inkscape:groupmode="layer">
+    <path id="path2" d="M0 650C177 604 331 624 458 694C580 760 693 736 819 670C920 618 1018 632 1080 677V1570H0Z" style="fill:#72855a"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Main environment" inkscape:groupmode="layer">
+    <path id="path3" d="M0 930C167 858 304 874 431 945C547 1009 651 997 779 915C902 836 1000 858 1080 903V1640H0Z" style="fill:#586f4c"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • Paths &amp; water" inkscape:groupmode="layer">
+    <path id="path4" d="M101 1228C220 1126 334 1113 449 1169L475 1252C373 1215 286 1250 199 1325Z M576 1137C697 1081 809 1094 909 1162L874 1250C777 1196 681 1206 603 1278Z" style="fill:#b29e5c"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Forest / objects" inkscape:groupmode="layer">
+    <path id="path5" d="M164 1270C244 1207 333 1197 424 1234m202-70c84-44 159-31 235 14m-584 111 22-12m83-82 17-11m485 27 19-11m-165 102 19-12" style="fill:none;stroke:#e2ce91;stroke-width:5;stroke-linecap:round"/>
+    <path id="path6" d="M0 1665C154 1632 297 1652 423 1694C552 1737 680 1711 800 1675C908 1643 1000 1652 1080 1684V1920H0Z" style="fill:#2d4039;opacity:0.5"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Texture" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Title &amp; note" inkscape:groupmode="layer">
+    <text id="text1" x="93" y="207" style="font-family:serif;font-size:47px;font-weight:700;letter-spacing:3px;fill:#25313a">HARVEST → SURPLUS → REVENUE</text>
+    <text id="text2" x="99" y="251" style="font-family:sans-serif;font-size:17px;letter-spacing:2px;fill:#6a604d">EXPLANATORY MODEL · NO QUANTITIES IMPLIED</text>
+    <text id="text3" x="97" y="1710" style="font-family:serif;font-size:20px;font-style:italic;fill:#4c4438">Harvest → surplus → revenue · explanatory model.</text>
+  </g>
+</svg>

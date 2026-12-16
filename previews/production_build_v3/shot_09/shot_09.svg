@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#e8d8b5"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Distant relief" inkscape:groupmode="layer">
+    <path id="path2" d="M130 620C235 545 381 538 536 557C689 576 827 614 929 693L937 883C857 960 823 1051 789 1156C749 1272 674 1381 575 1440C493 1487 414 1453 357 1376C296 1291 269 1186 225 1089C181 995 145 894 128 792Z" style="fill:#ddd0ae;stroke:#75644d;stroke-width:7"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Landmass" inkscape:groupmode="layer">
+    <path id="path3" d="M167 773C312 714 441 731 560 745C700 762 803 740 915 714M165 800C309 742 441 759 561 773C699 790 805 768 915 742M271 886C387 839 476 847 574 859M373 1001C454 960 520 962 603 973M470 1111C516 1088 560 1093 613 1105" style="fill:none;stroke:#4f91a0;stroke-width:8;stroke-linecap:round"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • Water &amp; pathways" inkscape:groupmode="layer">
+    <path id="path4" d="M486 901C513 873 552 875 570 903C588 932 571 961 541 964C514 967 486 948 484 925Z" style="fill:#d6ae5a;stroke:#8e641b;stroke-width:5"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Fields &amp; growth" inkscape:groupmode="layer">
+    <path id="path5" d="M183 680C300 616 429 600 558 615M224 1334C331 1403 418 1459 490 1466m205-802 43 26m-423 248 27-13m552 74 22-13m-148 280 20-12" style="fill:none;stroke:#a79672;stroke-width:4;stroke-linecap:round"/>
+    <path id="path6" d="M0 1660C165 1621 309 1644 431 1684C556 1725 678 1700 789 1664C900 1628 1000 1643 1080 1675V1920H0Z" style="fill:#35493e;opacity:0.48"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Marks &amp; textures" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Titles &amp; notes" inkscape:groupmode="layer">
+    <text id="text1" x="400" y="735" style="font-family:serif;font-size:20px;font-style:italic;fill:#346f7a">GANGA</text>
+    <text id="text2" x="524" y="944" style="font-family:sans-serif;font-size:18px;font-weight:700;fill:#76521b">MAGADHA</text>
+    <text id="text3" x="95" y="207" style="font-family:serif;font-size:49px;font-weight:700;letter-spacing:3px;fill:#25313a">MAGADHA IN THE GANGA VALLEY</text>
+    <text id="text4" x="100" y="251" style="font-family:sans-serif;font-size:17px;letter-spacing:2px;fill:#6a604d">MODERN BIHAR FOR ORIENTATION · CORE APPROXIMATE</text>
+    <text id="text5" x="98" y="1710" style="font-family:serif;font-size:20px;font-style:italic;fill:#4c4438">Ancient boundaries and river courses are schematic.</text>
+  </g>
+</svg>

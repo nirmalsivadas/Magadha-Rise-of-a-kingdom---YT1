@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Parchment" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#e8d8b5"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Approximate region" inkscape:groupmode="layer">
+    <path id="path2" d="M137 644C246 552 387 544 537 560C681 575 822 606 927 681L941 874C867 952 823 1052 787 1158C747 1273 674 1379 575 1443C494 1495 414 1455 355 1374C296 1293 269 1187 224 1090C181 995 146 893 129 792Z" style="fill:#ded0ae;stroke:#75644d;stroke-width:7"/>
+    <path id="path3" d="M183 705C295 636 422 619 554 633C690 646 809 669 899 723M169 861C300 784 419 767 556 781C675 794 783 817 858 851M216 1002C335 914 440 894 582 909C679 920 751 941 814 973M294 1147C397 1078 483 1056 603 1072C676 1082 725 1102 770 1124M368 1290C442 1238 519 1226 614 1245" style="fill:none;stroke:#b8a27b;stroke-width:3;opacity:0.62"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • River systems" inkscape:groupmode="layer">
+    <path id="path4" d="M150 791C293 760 412 786 531 797C666 808 797 780 931 759M154 820C297 789 416 815 535 826C671 837 802 809 934 788" style="fill:none;stroke:#4f91a0;stroke-width:8;stroke-linecap:round"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • Political marks" inkscape:groupmode="layer">
+    <path id="path5" d="M687 870C703 848 729 846 743 865C755 883 745 904 725 908C704 912 683 896 687 870Z M780 832C795 811 818 811 832 831C846 850 834 869 816 871C796 873 779 855 780 832Z M838 917C852 894 878 895 892 913C905 930 895 952 875 956C854 960 835 943 838 917Z M758 963C775 941 799 944 810 963C821 982 809 1001 790 1004C769 1007 752 988 758 963Z" style="fill:#667252;stroke:#546046;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+    <path id="path6" d="M716 878C753 850 788 841 817 842M742 886C793 887 838 900 865 926M719 895C741 922 763 945 783 968M793 872C807 897 814 923 790 970" style="fill:#9c875e;stroke:#546046;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Route &amp; connectors" inkscape:groupmode="layer">
+    <path id="path7" d="M293 770C412 742 548 746 692 759M370 790C486 772 594 779 685 795M242 1119l20-12m125-351 19-11m435 61 20-12m-142 326 19-12m-407 190 20-11m561-461 18-11" style="fill:none;stroke:#9b855b;stroke-width:4;stroke-linecap:round;opacity:0.68"/>
+    <path id="path8" d="M95 1619C229 1587 343 1607 445 1643C560 1684 680 1666 792 1632C896 1600 994 1613 1080 1647V1920H0Z" style="fill:#35483d;opacity:0.32"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Topographic marks" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Title &amp; caveat" inkscape:groupmode="layer">
+    <text id="text1" x="94" y="205" style="font-family:serif;font-size:48px;font-weight:700;letter-spacing:3px;fill:#25313a">VAJJI · CONFEDERACY</text>
+    <text id="text2" x="100" y="251" style="font-family:sans-serif;font-size:16px;letter-spacing:1.6px;fill:#6a604d">A COLLECTIVE POLITICAL FORM · NOT A SINGLE KINGDOM</text>
+    <text id="text3" x="98" y="1708" style="font-family:serif;font-size:19px;font-style:italic;fill:#4c4438">Linked nodes distinguish the confederacy from a single ruler's realm.</text>
+    <text id="text4" x="411" y="779" style="font-family:serif;font-size:20px;font-style:italic;fill:#346f7a">GANGA</text>
+  </g>
+</svg>

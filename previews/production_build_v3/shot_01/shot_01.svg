@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#dca56f"/>
+    <path id="path2" d="M0 0H1080V1920H0Z" style="fill:#ead6ae;opacity:0.7"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Distant relief" inkscape:groupmode="layer">
+    <path id="path3" d="M110 635C196 523 332 470 492 480C635 487 792 518 930 603L973 755C900 807 838 918 802 1040C767 1159 732 1287 614 1388C543 1449 458 1490 382 1422C315 1363 300 1255 257 1153C215 1054 154 952 115 844C89 772 91 689 110 635Z" style="fill:#d1bc8f;stroke:#75644d;stroke-width:8;stroke-linejoin:round"/>
+    <path id="path4" d="M142 678C237 552 370 523 500 530C635 536 779 569 889 635M128 747C240 623 365 590 503 599C651 608 766 632 862 693M147 835C248 725 386 684 535 696C665 707 765 730 828 774M185 943C289 834 427 795 575 803C680 809 741 832 794 863M224 1050C327 954 437 921 590 921C670 921 726 942 765 963M267 1163C369 1070 479 1046 615 1049C673 1051 714 1064 744 1080M316 1270C398 1196 492 1177 611 1185C648 1187 676 1196 701 1210" style="fill:none;stroke:#b69f76;stroke-width:3;opacity:0.56;stroke-linecap:round"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Landmass" inkscape:groupmode="layer">
+    <path id="path5" d="M94 727C240 699 364 739 478 750C622 764 771 725 963 704M91 756C245 728 368 768 481 779C623 792 770 754 963 733" style="fill:none;stroke:#4f91a0;stroke-width:10;stroke-linecap:round"/>
+    <path id="path6" d="M270 641C293 675 293 713 296 744M501 626C513 669 513 707 508 748M725 653C711 683 701 714 700 746M322 947C361 909 398 872 436 827M612 953C654 915 691 876 721 834" style="fill:none;stroke:#6ca0a0;stroke-width:6;stroke-linecap:round"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • Rivers &amp; routes" inkscape:groupmode="layer">
+    <path id="path7" d="M623 700C648 685 676 688 693 707C708 726 702 749 680 760C657 771 627 761 618 741C611 726 613 711 623 700Z M449 748C462 739 479 740 491 750M527 773C540 762 560 763 571 774" style="fill:#d6ae5a;stroke:#8e641b;stroke-width:5"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Settlements &amp; forms" inkscape:groupmode="layer">
+    <path id="path8" d="M105 1090C135 1074 156 1072 180 1086M895 1079C921 1061 945 1065 966 1083M183 1190l18-12m32 39 20-10m-44-156 16-12m657-15 21-11m-55 119 19-12m-640-492 18-13m529 36 20 10m-371 302 18 8m343-159 18-8" style="fill:none;stroke:#89724f;stroke-width:4;stroke-linecap:round;opacity:0.7"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Vegetation &amp; texture" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Light &amp; linework" inkscape:groupmode="layer">
+    <path id="path9" d="M112 1674H968" style="fill:none;stroke:#705c45;stroke-width:2;opacity:0.6"/>
+  </g>
+  <g id="layer9" inkscape:label="08 • Titles &amp; captions" inkscape:groupmode="layer">
+    <text id="text1" x="108" y="202" style="font-family:serif;font-size:52px;font-weight:700;letter-spacing:4px;fill:#25313a">SIXTEEN MAHAJANAPADAS</text>
+    <text id="text2" x="112" y="244" style="font-family:sans-serif;font-size:17px;letter-spacing:3px;fill:#715d45">TEXTUAL LIST · APPROXIMATE GEOGRAPHY</text>
+    <text id="text3" x="188" y="671" style="font-family:sans-serif;font-size:19px;font-weight:700;fill:#25313a">KOSALA</text>
+    <text id="text4" x="565" y="786" style="font-family:sans-serif;font-size:17px;font-weight:700;fill:#25313a">VATSA</text>
+    <text id="text5" x="282" y="876" style="font-family:sans-serif;font-size:17px;font-weight:700;fill:#25313a">AVANTI</text>
+    <text id="text6" x="659" y="675" style="font-family:sans-serif;font-size:15px;font-weight:700;fill:#25313a">VAJJI · CONFEDERACY</text>
+    <text id="text7" x="531" y="814" style="font-family:sans-serif;font-size:19px;font-weight:700;fill:#7a551c">MAGADHA</text>
+    <text id="text8" x="409" y="719" style="font-family:serif;font-size:22px;font-style:italic;fill:#346f7a">GANGA</text>
+    <text id="text9" x="112" y="1720" style="font-family:serif;font-size:22px;font-style:italic;fill:#4c4438">Ancient texts name sixteen major polities; boundaries are schematic.</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#d7c39a"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Distant land" inkscape:groupmode="layer">
+    <path id="path2" d="M0 700C123 599 252 551 382 583C497 611 551 677 673 642C823 598 928 645 1080 567V1456H0Z" style="fill:#859067"/>
+    <path id="path3" d="M0 915C139 823 256 818 379 881C497 941 567 928 682 861C820 781 934 817 1080 890V1492H0Z" style="fill:#657854"/>
+    <path id="path4" d="M0 1081C138 996 246 1003 351 1057C460 1112 554 1082 662 1025C802 951 934 994 1080 1070V1560H0Z" style="fill:#4f704c"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Relief &amp; terrain" inkscape:groupmode="layer">
+    <path id="path5" d="M0 1205C155 1185 245 1218 347 1252C447 1286 562 1272 680 1223C821 1165 925 1180 1080 1228" style="fill:none;stroke:#4f91a0;stroke-width:32;stroke-linecap:round"/>
+    <path id="path6" d="M0 1195C155 1175 245 1208 347 1242C447 1276 562 1262 680 1213C821 1155 925 1170 1080 1218" style="fill:none;stroke:#8eb6aa;stroke-width:17;stroke-linecap:round"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • Water &amp; routes" inkscape:groupmode="layer">
+    <path id="path7" d="M0 1395C100 1360 187 1383 273 1429L323 1476C241 1452 172 1466 112 1512C80 1471 42 1452 0 1465Z M807 1366C884 1314 972 1319 1035 1371C1052 1385 1067 1403 1080 1421V1512C1027 1468 969 1478 921 1518C891 1459 851 1409 807 1366Z" style="fill:#354e42"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Vegetation &amp; objects" inkscape:groupmode="layer">
+    <path id="path8" d="M91 1456l-10-56m20 54 19-43m66 63 9-52m731 31 14-46m45 59 19-48m38 64 13-39M65 1324C136 1306 196 1313 244 1342m599-18c70-31 132-27 192-1" style="fill:none;stroke:#c3ae7a;stroke-width:6;stroke-linecap:round"/>
+    <path id="path9" d="M67 950l24-14m42 39 19-12m-61 129 25-14m160-282 19-12m625 79 23-11m-77 186 25-14m-681 278 25-13m627 44 21-14m-341-336 17-11m91 18 17-12" style="fill:none;stroke:#d8c392;stroke-width:4;stroke-linecap:round;opacity:0.62"/>
+    <path id="path10" d="M0 1610C168 1569 285 1585 398 1622C512 1658 624 1640 737 1608C861 1573 971 1581 1080 1621V1920H0Z" style="fill:#34483d;opacity:0.56"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Detail" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Title &amp; annotation" inkscape:groupmode="layer">
+    <text id="text1" x="95" y="207" style="font-family:serif;font-size:50px;font-weight:700;letter-spacing:3px;fill:#25313a">GEOGRAPHY</text>
+    <text id="text2" x="100" y="251" style="font-family:sans-serif;font-size:17px;letter-spacing:2px;fill:#6a604d">GANGA PLAIN · SOUTHERN WOODLAND · RAJAGRIHA HILLS</text>
+    <text id="text3" x="98" y="1702" style="font-family:serif;font-size:21px;font-style:italic;fill:#4c4438">Aerial relief · schematic geography</text>
+  </g>
+</svg>

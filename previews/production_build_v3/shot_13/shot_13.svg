@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#8da08a"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Background depth" inkscape:groupmode="layer">
+    <path id="path2" d="M0 590C154 538 273 557 395 625C515 691 617 677 743 605C862 536 978 555 1080 611V1680H0Z" style="fill:#83926c"/>
+    <path id="path3" d="M0 910C111 827 242 820 358 886C480 957 572 947 694 870C821 791 957 807 1080 886V1720H0Z" style="fill:#536e50"/>
+    <path id="path4" d="M0 1211C109 1117 221 1119 317 1176C414 1233 505 1233 598 1175C715 1102 831 1127 922 1193C980 1236 1031 1240 1080 1218V1790H0Z" style="fill:#3f5945"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Main environment" inkscape:groupmode="layer">
+    <path id="path5" d="M0 1512C177 1480 292 1528 390 1573C500 1624 616 1612 742 1556C857 1505 967 1518 1080 1566" style="fill:none;stroke:#b3aa79;stroke-width:34;stroke-linecap:round"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • Paths &amp; water" inkscape:groupmode="layer">
+    <path id="path6" d="M401 1455C397 1418 417 1391 455 1384C481 1368 518 1372 543 1387C567 1401 584 1427 585 1456L610 1468L609 1505L572 1510L562 1586L531 1587L522 1517L474 1517L465 1587L434 1587L427 1511L393 1500L394 1474Z M564 1417C581 1399 600 1405 604 1425L599 1464L584 1470L574 1453Z M580 1460C592 1475 591 1496 582 1514L570 1520L572 1489Z" style="fill:#85877a;stroke:#4b5148;stroke-width:6;stroke-linejoin:round"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Forest / objects" inkscape:groupmode="layer">
+    <path id="path7" d="M413 1400C430 1377 453 1371 473 1378m77 35 20 19m-112 10v21m67 7v20m-161-95 17-10m390-31 19-12m-522 165 20-11m630-54 21-12" style="fill:none;stroke:#c5bc91;stroke-width:5;stroke-linecap:round;opacity:0.8"/>
+    <path id="path8" d="M0 1665C154 1632 297 1652 423 1694C552 1737 680 1711 800 1675C908 1643 1000 1652 1080 1684V1920H0Z" style="fill:#2d4039;opacity:0.5"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Texture" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Title &amp; note" inkscape:groupmode="layer">
+    <text id="text1" x="93" y="207" style="font-family:serif;font-size:47px;font-weight:700;letter-spacing:3px;fill:#25313a">TIMBER · FOREST · ELEPHANTS</text>
+    <text id="text2" x="99" y="251" style="font-family:sans-serif;font-size:17px;letter-spacing:2px;fill:#6a604d">REGIONAL ECOLOGY · UNARMED ANIMAL</text>
+    <text id="text3" x="97" y="1710" style="font-family:serif;font-size:20px;font-style:italic;fill:#4c4438">Elephant shown in forest setting; no armor or howdah.</text>
+  </g>
+</svg>

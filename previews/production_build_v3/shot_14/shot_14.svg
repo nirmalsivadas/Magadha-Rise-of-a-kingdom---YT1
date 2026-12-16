@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#e8d8b5"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Background depth" inkscape:groupmode="layer">
+    <path id="path2" d="M150 632C265 545 405 548 552 564C697 579 821 609 925 680L943 868C860 941 822 1050 785 1161C744 1284 675 1386 573 1448C493 1497 415 1455 356 1376C297 1293 266 1181 224 1090C179 991 146 892 130 792Z" style="fill:#ddd0ad;stroke:#75644d;stroke-width:7"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Main environment" inkscape:groupmode="layer">
+    <path id="path3" d="M168 785C304 722 427 740 553 754C688 768 806 748 920 720M180 815C317 751 428 770 554 783C690 798 806 777 921 750" style="fill:none;stroke:#4f91a0;stroke-width:8;stroke-linecap:round"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • Paths &amp; water" inkscape:groupmode="layer">
+    <path id="path4" d="M248 1225l53-76 63 24 36 60-33 66-76-3Z" style="fill:#555b5d;stroke:#343e42;stroke-width:6"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Forest / objects" inkscape:groupmode="layer">
+    <path id="path5" d="M230 1176l25-15m76-7 19 8m-37 74 25-13m-5 60 22-15m394-465 19-11m-488 372 19-12" style="fill:none;stroke:#a99a77;stroke-width:4;stroke-linecap:round"/>
+    <path id="path6" d="M0 1665C154 1632 297 1652 423 1694C552 1737 680 1711 800 1675C908 1643 1000 1652 1080 1684V1920H0Z" style="fill:#2d4039;opacity:0.5"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Texture" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Title &amp; note" inkscape:groupmode="layer">
+    <text id="text1" x="93" y="207" style="font-family:serif;font-size:47px;font-weight:700;letter-spacing:3px;fill:#25313a">IRON ACCESS</text>
+    <text id="text2" x="99" y="251" style="font-family:sans-serif;font-size:17px;letter-spacing:2px;fill:#6a604d">NEIGHBOURING REGIONS · ROLE DEBATED</text>
+    <text id="text3" x="97" y="1710" style="font-family:serif;font-size:20px;font-style:italic;fill:#4c4438">Iron's contribution and source areas remain debated.</text>
+  </g>
+</svg>

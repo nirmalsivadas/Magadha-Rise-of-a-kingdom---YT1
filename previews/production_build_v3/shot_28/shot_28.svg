@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#e8d8b5"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Distant relief" inkscape:groupmode="layer">
+    <path id="path2" d="M120 645C234 552 386 543 538 560C687 577 824 607 927 683L940 874C861 951 822 1052 786 1158C747 1273 675 1381 575 1443C492 1495 414 1454 355 1375C296 1292 268 1186 224 1090C180 993 146 892 128 791Z" style="fill:#ded0ae;stroke:#75644d;stroke-width:7"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Main field" inkscape:groupmode="layer">
+    <path id="path3" d="M158 793C294 761 416 785 533 797C667 809 797 780 933 759M161 821C297 790 418 814 536 826C671 838 802 809 936 788M186 702C297 636 425 621 554 635C688 649 807 670 900 723M215 1002C336 914 441 895 581 909C678 919 752 941 814 973" style="fill:none;stroke:#4f91a0;stroke-width:7;stroke-linecap:round"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • River &amp; connectors" inkscape:groupmode="layer">
+    <path id="path4" d="M453 906C487 868 543 870 570 903C592 930 578 968 543 982C509 995 467 976 453 944Z M634 929C703 885 782 877 864 888C834 935 792 962 738 978C689 991 655 974 634 929Z" style="fill:#d6ae5a;stroke:#8e641b;stroke-width:5"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Polity / settlement" inkscape:groupmode="layer">
+    <path id="path5" d="M180 694C295 630 422 615 549 628M235 1111l19-12m651-439 21-12m-512 737 19-11m-302-475 18-12m674 199 20-12" style="fill:none;stroke:#a18a5e;stroke-width:4;stroke-linecap:round"/>
+    <path id="path6" d="M98 1614C231 1583 344 1603 449 1640C565 1681 681 1665 795 1630C899 1598 994 1610 1080 1645V1920H0Z" style="fill:#35483d;opacity:0.3"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Hatching &amp; accents" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Title &amp; caveat" inkscape:groupmode="layer">
+    <text id="text1" x="93" y="205" style="font-family:serif;font-size:44px;font-weight:700;letter-spacing:2px;fill:#25313a">FROM MAHAJANAPADA TO EMPIRE</text>
+    <text id="text2" x="99" y="251" style="font-family:sans-serif;font-size:15px;letter-spacing:1.4px;fill:#6a604d">MAGADHA → MAURYAN SPHERE · APPROXIMATE</text>
+    <text id="text3" x="98" y="1708" style="font-family:serif;font-size:19px;font-style:italic;fill:#4c4438">Textual sixteen; schematic geography; later capital Pataliputra.</text>
+  </g>
+</svg>

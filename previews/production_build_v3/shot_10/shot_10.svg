@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080px" height="1920px" viewBox="0 0 1080 1920">
+  <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer"/>
+  <g id="layer2" inkscape:label="01 • Atmosphere" inkscape:groupmode="layer">
+    <path id="path1" d="M0 0H1080V1920H0Z" style="fill:#d7c39a"/>
+  </g>
+  <g id="layer3" inkscape:label="02 • Distant relief" inkscape:groupmode="layer">
+    <path id="path2" d="M0 585C176 543 316 577 424 628C549 687 680 642 797 593C897 551 1008 562 1080 607V1920H0Z" style="fill:#8e9967"/>
+    <path id="path3" d="M0 914C142 845 257 866 371 930C484 994 578 978 704 899C840 814 963 851 1080 914V1920H0Z" style="fill:#697e54"/>
+  </g>
+  <g id="layer4" inkscape:label="03 • Landmass" inkscape:groupmode="layer">
+    <path id="path5" d="M0 1027C148 986 255 1008 361 1061C456 1109 558 1108 663 1056C794 992 917 1000 1080 1046" style="fill:none;stroke:#4f91a0;stroke-width:34;stroke-linecap:round"/>
+    <path id="path6" d="M0 1018C148 977 255 999 361 1052C456 1100 558 1099 663 1047C794 983 917 991 1080 1037" style="fill:none;stroke:#a3c2a5;stroke-width:14;stroke-linecap:round"/>
+  </g>
+  <g id="layer5" inkscape:label="04 • Water &amp; pathways" inkscape:groupmode="layer">
+    <path id="path4" d="M0 1055C146 1005 260 1037 356 1096L429 1156C329 1124 247 1149 166 1210C101 1154 48 1136 0 1154Z M1080 1053C988 1014 917 1035 837 1087L757 1148C853 1112 935 1144 1012 1206C1044 1163 1064 1147 1080 1155Z" style="fill:#435e45"/>
+    <path id="path7" d="M98 1311C235 1210 334 1194 437 1233L466 1317C355 1290 276 1319 186 1390Z M600 1218C717 1169 828 1178 931 1246L886 1324C792 1271 708 1275 628 1327Z M290 1455C407 1376 498 1383 584 1412L550 1508C455 1478 385 1492 327 1542Z" style="fill:#b2a05e;stroke:#7a7950;stroke-width:5"/>
+  </g>
+  <g id="layer6" inkscape:label="05 • Fields &amp; growth" inkscape:groupmode="layer">
+    <path id="path8" d="M131 1333C242 1260 335 1246 414 1275M645 1287C739 1240 815 1248 879 1289M345 1481C420 1439 483 1440 540 1460M201 1358l20-12m102-89 18-11m391 26 20-12m-206 208 22-13m-410-80 19-11m603-51 18-12" style="fill:none;stroke:#e1c886;stroke-width:4;stroke-linecap:round;opacity:0.75"/>
+    <path id="path9" d="M0 1660C165 1621 309 1644 431 1684C556 1725 678 1700 789 1664C900 1628 1000 1643 1080 1675V1920H0Z" style="fill:#35493e;opacity:0.48"/>
+  </g>
+  <g id="layer7" inkscape:label="06 • Marks &amp; textures" inkscape:groupmode="layer"/>
+  <g id="layer8" inkscape:label="07 • Titles &amp; notes" inkscape:groupmode="layer">
+    <text id="text1" x="95" y="207" style="font-family:serif;font-size:49px;font-weight:700;letter-spacing:3px;fill:#25313a">RIVERS &amp; FIELDS</text>
+    <text id="text2" x="100" y="251" style="font-family:sans-serif;font-size:17px;letter-spacing:2px;fill:#6a604d">FERTILE AGRICULTURAL LAND · REGIONAL VARIATION</text>
+    <text id="text3" x="98" y="1710" style="font-family:serif;font-size:20px;font-style:italic;fill:#4c4438">Ganga and tributaries · schematic courses.</text>
+  </g>
+</svg>
